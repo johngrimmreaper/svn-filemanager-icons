@@ -1,0 +1,72 @@
+Source: svn-filemanager-icons
+Section: utils
+Priority: optional
+Maintainer: Reaper <JohnGrimmReaper@disroot.org>
+Build-Depends:
+ debhelper-compat (= 13),
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://github.com/johngrimmreaper/svn-filemanager-icons
+
+Package: svn-filemanager-icons-common
+Architecture: all
+Multi-Arch: foreign
+Depends:
+ ${misc:Depends},
+ hicolor-icon-theme
+Description: Subversion status emblem icons for file manager extensions
+ This package contains the shared Subversion status emblem icons and Python
+ helper module used by the svn-filemanager-icons file manager extensions.
+ .
+ These files are used by the Nemo, Caja, and Nautilus extension packages.
+
+Package: nemo-svn-filemanager-icons
+Architecture: all
+Depends:
+ ${misc:Depends},
+ nemo,
+ nemo-python,
+ python3,
+ python3-gi,
+ subversion,
+ svn-filemanager-icons-common (= ${binary:Version})
+Description: Subversion status emblems for Nemo
+ This package installs a Nemo Python extension that overlays Subversion status
+ emblems on files and directories inside SVN working copies.
+ .
+ It provides visual clues for clean, modified, added, deleted, conflicted,
+ unversioned, ignored, external, and locked SVN states.
+
+Package: caja-svn-filemanager-icons
+Architecture: all
+Depends:
+ ${misc:Depends},
+ caja,
+ python3,
+ python3-caja,
+ python3-gi,
+ subversion,
+ svn-filemanager-icons-common (= ${binary:Version})
+Description: Subversion status emblems for Caja
+ This package installs a Caja Python extension that overlays Subversion status
+ emblems on files and directories inside SVN working copies.
+ .
+ It provides visual clues for clean, modified, added, deleted, conflicted,
+ unversioned, ignored, external, and locked SVN states.
+
+Package: nautilus-svn-filemanager-icons
+Architecture: all
+Depends:
+ ${misc:Depends},
+ nautilus,
+ python3,
+ python3-gi,
+ python3-nautilus,
+ subversion,
+ svn-filemanager-icons-common (= ${binary:Version})
+Description: Subversion status emblems for Nautilus
+ This package installs a Nautilus Python extension that overlays Subversion
+ status emblems on files and directories inside SVN working copies.
+ .
+ It provides visual clues for clean, modified, added, deleted, conflicted,
+ unversioned, ignored, external, and locked SVN states.

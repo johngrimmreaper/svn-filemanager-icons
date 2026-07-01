@@ -1,0 +1,5 @@
+svn-filemanager-icons (0.1.0-1) UNRELEASED; urgency=medium
+
+  * Initial Debian packaging.
+
+ -- Reaper <JohnGrimmReaper@disroot.org>  Wed, 01 Jul 2026 04:10:18 +0000
