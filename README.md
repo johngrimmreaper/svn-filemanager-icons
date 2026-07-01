@@ -63,3 +63,24 @@ Chris Billington.
 
 SVN adaptation and Debian packaging:
 Reaper <JohnGrimmReaper@disroot.org>.
+
+## Developer test helpers
+
+Run parser/unit tests without a desktop session:
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
+Create an offline SVN working-copy fixture on a machine with `subversion`
+installed:
+
+```bash
+tools/create-local-svn-fixture.sh
+```
+
+Inspect computed emblem names from the command line:
+
+```bash
+tools/inspect-status.py /path/to/working-copy
+```
