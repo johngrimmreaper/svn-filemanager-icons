@@ -1,0 +1,14 @@
+SVN file manager icons
+======================
+
+SVN version and Debian packaging:
+  Reaper <JohnGrimmReaper@disroot.org>
+
+Original project credited for the file-manager overlay idea, BSD-2-Clause
+licensing model, extension-directory layout, and asynchronous helper-process
+architecture:
+  Chris Billington <https://github.com/chrisjbillington/git-nautilus-icons>
+
+This project intentionally does not copy RabbitVCS code. RabbitVCS is a larger
+GPL-licensed graphical VCS frontend; svn-filemanager-icons is meant to remain a
+small, passive emblem provider.
