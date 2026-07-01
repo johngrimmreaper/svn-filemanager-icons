@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <title>svn-conflicted</title>
+  <circle cx="8" cy="8" r="7" fill="#c62828" stroke="#1b1b1b" stroke-width="1"/>
+  <circle cx="8" cy="8" r="5.7" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.7"/>
+  <text x="8" y="10.8" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="8" font-weight="bold" fill="#ffffff">!</text>
+</svg>
